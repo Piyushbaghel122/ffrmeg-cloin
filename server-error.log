@@ -1,1 +1,2 @@
 IMPORTANT! Eviction policy is volatile-lru. It should be "noeviction"
+Redis queue unavailable: read ECONNRESET
